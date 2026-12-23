@@ -13,6 +13,12 @@ Os nomes exatos estão em `src/filtro.ts` (CAMPOS).
 Aeon, Noema, Plough, AI Frontiers, Collaborative Fund, Asimov Press, revistas acadêmicas abertas,
 ensaios de pesquisadores e pensadores em português, inglês, alemão, italiano, espanhol ou outro idioma traduzível.
 
+## Artigos científicos
+Artigo de revista acadêmica com revisão por pares leva `"tipo": "cientifico"`. Ensaio não leva o campo.
+Preprint (arXiv etc.) não entra. Na `intro`, dizer em uma frase o que foi medido e a principal limitação, inclusive quem financiou se for empresa interessada.
+Correlação não é causa: escrever a tese sem prometer mais do que o estudo mostra.
+Quem usa o app pode desligar os científicos, então todo campo precisa continuar com pelo menos um ensaio.
+
 ## Eliminatórios
 - Abrir a página de cada candidato e conferir ali: link abre de graça, autor, data e título. Nunca preencher de memória.
 - Publicado a partir de 01/10/2025.

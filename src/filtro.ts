@@ -1,11 +1,12 @@
 // Regra do filtro. O app e o script do agente usam este mesmo arquivo.
-export const CAMPOS = ['Filosofia e IA', 'Mente e IA', 'Comunidade e IA', 'Comunidade', 'Tecnologia Futurística', 'IA e Princípios Bíblicos', 'Investimentos e Dinheiro'] as const;
+export const CAMPOS = ['Filosofia e IA', 'Mente e IA', 'Psicologia e IA', 'Comunidade e IA', 'Comunidade', 'Conexão Animal e Pessoa', 'Tecnologia Futurística', 'IA e Princípios Bíblicos', 'Investimentos e Dinheiro'] as const;
 export type Campo = (typeof CAMPOS)[number];
 export type Marca = 'tese' | 'ressalva' | 'criterio';
 export type Trecho = { t: string; m?: Marca };
 export type Artigo = {
   id: string; titulo: string; autor: string; fonte: string; data: string; idioma: string; url: string;
   campo: Campo; minutos: number; pdf?: boolean;
+  tipo?: 'cientifico'; // revista acadêmica com revisão por pares; sem o campo, é ensaio
   intro: Trecho[][]; pontos: string[];
   tese: { frase: string; contra: string };
   notas: { tese: number; autor: number; durabilidade: number; conversa: number; pratica: number };

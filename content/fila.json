@@ -92,6 +92,7 @@
       "data": true,
       "gratis": true
     },
+    "tipo": "cientifico",
     "motivo": "nota 10"
   },
   {
@@ -207,6 +208,63 @@
       "gratis": true
     },
     "duvida": "só a página da revista e o resumo foram lidos; o PDF completo não abriu nesta rodada",
+    "tipo": "cientifico",
     "motivo": "só a página da revista e o resumo foram lidos; o PDF completo não abriu nesta rodada"
+  },
+  {
+    "id": "peeters-momento",
+    "titulo": "Human-animal interaction: understanding the role of dog and cat interactions in emotional wellbeing",
+    "autor": "Sanne Peeters, Karin Hediger e outros",
+    "fonte": "Frontiers in Psychology",
+    "data": "2026-06-16",
+    "idioma": "inglês",
+    "campo": "Conexão Animal e Pessoa",
+    "minutos": 30,
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1768288/full",
+    "intro": [
+      [
+        {
+          "t": "188 donos de cães e gatos responderam várias vezes ao dia como se sentiam. "
+        },
+        {
+          "t": "Interagir com o bicho veio junto com um humor melhor naquele momento",
+          "m": "tese"
+        },
+        {
+          "t": ", mas não amorteceu o estresse. "
+        },
+        {
+          "t": "O estudo foi pago pela Nestlé Purina",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Vale para cães e gatos",
+      "Não mostra causa",
+      "Amostra pequena e pouco diversa"
+    ],
+    "tese": {
+      "frase": "O contato com o animal melhora o momento, mas não apaga o estresse.",
+      "contra": "Pode ser o contrário: de bom humor a pessoa procura mais o bicho."
+    },
+    "notas": {
+      "tese": 1,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 1,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "tipo": "cientifico",
+    "motivo": "nota 10"
   }
 ]

@@ -125,6 +125,60 @@
     }
   },
   {
+    "id": "wooldridge-lembra",
+    "titulo": "At least it remembers",
+    "autor": "Tom Wooldridge",
+    "fonte": "Aeon",
+    "data": "2026-11-19",
+    "idioma": "inglês",
+    "campo": "Psicologia e IA",
+    "minutos": 20,
+    "url": "https://aeon.co/essays/what-would-parenting-by-ai-look-like",
+    "intro": [
+      [
+        {
+          "t": "Psicólogo e psicanalista, Wooldridge sustenta que "
+        },
+        {
+          "t": "a criança sem atenção humana confiável pode achar numa IA algo parecido com acolhimento",
+          "m": "tese"
+        },
+        {
+          "t": ", e que isso socorre e prende ao mesmo tempo. "
+        },
+        {
+          "t": "É um ensaio de interpretação, com casos compostos, não um estudo",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "A IA se ajusta à criança, mas não é transformada por ela",
+      "Proibir não resolve a falta de gente por perto",
+      "O que faz falta é presença recíproca"
+    ],
+    "tese": {
+      "frase": "A IA conforta porque está sempre ali, mas não troca de verdade.",
+      "contra": "Para quem não tem ninguém à noite, algum conforto pode ser melhor que nenhum."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
     "id": "oldfield-comunidade",
     "titulo": "Living in community is where self-illusions go to die",
     "autor": "Elizabeth Oldfield",
@@ -290,6 +344,62 @@
       "data": true,
       "gratis": true
     }
+  },
+  {
+    "id": "marti-pets",
+    "titulo": "Factors of pet ownership associated with human health: A representative cross-sectional survey of Switzerland",
+    "autor": "Rahel Marti, Karin Hediger e outros",
+    "fonte": "PLOS One",
+    "data": "2026-07-29",
+    "idioma": "inglês",
+    "campo": "Conexão Animal e Pessoa",
+    "minutos": 40,
+    "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371%2Fjournal.pone.0352778",
+    "intro": [
+      [
+        {
+          "t": "Pesquisa representativa na Suíça, com 2.328 adultos. "
+        },
+        {
+          "t": "Ter animal, sozinho, não veio junto com menos solidão nem mais satisfação com a vida",
+          "m": "tese"
+        },
+        {
+          "t": ". O que às vezes se ligou ao bem-estar foi o apoio sentido e o tempo com o bicho. "
+        },
+        {
+          "t": "É um retrato de um momento: não mostra causa",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Donos relataram saúde um pouco pior",
+      "A relação com o animal pesa mais que a posse",
+      "Vale para a Suíça, não necessariamente para o Brasil"
+    ],
+    "tese": {
+      "frase": "Não é ter o animal, é a relação com ele.",
+      "contra": "Quem já está pior pode procurar um animal justamente por isso, e o estudo não separa."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "tipo": "cientifico",
+    "pdf": true
   },
   {
     "id": "naitelbarj-muda",
@@ -506,6 +616,176 @@
     "notas": {
       "tese": 1,
       "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "wenger-criativas",
+    "titulo": "Large language models are homogeneously creative",
+    "autor": "Emily Wenger e Yoed N. Kenett",
+    "fonte": "PNAS Nexus",
+    "data": "2026-03-24",
+    "idioma": "inglês",
+    "campo": "Mente e IA",
+    "minutos": 20,
+    "url": "https://academic.oup.com/pnasnexus/article/5/3/pgag042/8529001",
+    "intro": [
+      [
+        {
+          "t": "Os autores compararam 102 pessoas e 22 modelos de linguagem em testes de criatividade. "
+        },
+        {
+          "t": "As respostas das IAs se parecem muito mais entre si do que as das pessoas",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "São testes curtos de laboratório, não obras criativas",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Uma resposta isolada da IA pode parecer tão original quanto a humana",
+      "O problema aparece no conjunto",
+      "Aumentar o acaso do modelo piora a qualidade"
+    ],
+    "tese": {
+      "frase": "Se todos criam com IA, as ideias tendem a ficar parecidas.",
+      "contra": "Cada pessoa pode pedir e editar de um jeito diferente, o que o teste não mede."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "tipo": "cientifico"
+  },
+  {
+    "id": "li-estranho",
+    "titulo": "Is a random human peer better than a highly supportive chatbot in reducing loneliness over time?",
+    "autor": "Ruo-Ning Li, Dunigan Folk, Elizabeth Dunn e outros",
+    "fonte": "Journal of Experimental Social Psychology",
+    "data": "2026-03-10",
+    "idioma": "inglês",
+    "campo": "Psicologia e IA",
+    "minutos": 25,
+    "url": "https://youthrex.com/wp-content/uploads/2026/04/Is-a-random-human-peer-better-than-a-highly-supportive-chatbot-in-reducing-loneliness-over-time.pdf",
+    "intro": [
+      [
+        {
+          "t": "Por 14 dias, calouros conversaram com um chatbot acolhedor, com um colega sorteado ou escreveram um diário. "
+        },
+        {
+          "t": "Só quem falou com uma pessoa ficou menos solitário",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "A maioria já começava pouco solitária e as duplas se conheceram presencialmente",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "O chatbot ficou igual ao diário na solidão",
+      "Quem usou o chatbot relatou menos humor negativo",
+      "Um desconhecido comum foi melhor que a máquina gentil"
+    ],
+    "tese": {
+      "frase": "Contra a solidão, um desconhecido de carne e osso vale mais que um chatbot gentil.",
+      "contra": "Foram só duas semanas e nem todo mundo tem com quem ser sorteado."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "pdf": true,
+    "tipo": "cientifico"
+  },
+  {
+    "id": "mills-ceu",
+    "titulo": "Pets in Heaven",
+    "autor": "David Mills",
+    "fonte": "Plough",
+    "data": "2026-03-04",
+    "idioma": "inglês",
+    "campo": "Conexão Animal e Pessoa",
+    "minutos": 9,
+    "url": "https://www.plough.com/articles/pets-in-heaven",
+    "intro": [
+      [
+        {
+          "t": "Jornalista, Mills parte da morte do cachorro Rupert para contestar a ideia de que bicho de estimação não vai para o céu. Para ele, "
+        },
+        {
+          "t": "o amor se dirige a uma criatura única, não a um tipo",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "É uma esperança cristã argumentada, não uma prova",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "O site limita quantos textos abrem de graça."
+        }
+      ]
+    ],
+    "pontos": [
+      "O luto por um animal é levado a sério",
+      "Amar é amar este, não outro igual",
+      "A nova criação aperfeiçoaria o amor, sem apagá-lo"
+    ],
+    "tese": {
+      "frase": "Quem amou um animal pode esperar reencontrá-lo.",
+      "contra": "Teólogos da linha de Tomás de Aquino negam que animais tenham alma que sobreviva."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
       "durabilidade": 2,
       "conversa": 2,
       "pratica": 1
