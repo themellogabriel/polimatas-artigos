@@ -1144,7 +1144,7 @@
     "idioma": "inglês",
     "campo": "Conexão Animal e Pessoa",
     "minutos": 40,
-    "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371%2Fjournal.pone.0352778",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0352778",
     "intro": [
       [
         {
@@ -1188,8 +1188,7 @@
       "data": true,
       "gratis": true
     },
-    "tipo": "cientifico",
-    "pdf": true
+    "tipo": "cientifico"
   },
   {
     "id": "peeters-momento",

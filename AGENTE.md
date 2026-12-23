@@ -23,6 +23,7 @@ Quem usa o app pode desligar os científicos, então todo campo precisa continua
 - Abrir a página de cada candidato e conferir ali: link abre de graça, autor, data e título. Nunca preencher de memória.
 - Publicado a partir de 01/10/2025.
 - Sem propaganda, lista de dicas ou notícia rasa.
+- Preferir a página do artigo ao PDF (o tradutor do app só funciona em página). PDF só se não houver página aberta, com `"pdf": true`.
 - NUNCA coach brasileiro focado em vender produto ou curso.
 - Não repetir link ou id que já está em `content/candidatos.json`.
 
