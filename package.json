@@ -1,0 +1,6 @@
+{
+  "name": "polimatas-artigos",
+  "private": true,
+  "type": "module",
+  "scripts": { "filtrar": "node scripts/filtrar.mjs", "test": "node --test testes/lista.test.mjs" }
+}

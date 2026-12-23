@@ -1,0 +1,144 @@
+[
+  {
+    "id": "wolfendale-almas",
+    "titulo": "If we hope to build artificial souls, where should we start?",
+    "autor": "Peter Wolfendale",
+    "fonte": "Aeon",
+    "data": "2026-03-19",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 37,
+    "url": "https://aeon.co/essays/if-we-hope-to-build-artificial-souls-where-should-we-start",
+    "intro": [
+      [
+        {
+          "t": "O filósofo compara o debate atual com a disputa entre mecanicismo e romantismo do século 18. Para ele, o que nos distingue é a liberdade: "
+        },
+        {
+          "t": "sabedoria, criatividade e autonomia",
+          "m": "tese"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Inteligência, consciência e pessoa são coisas diferentes",
+      "Liberdade vai além de resolver problemas"
+    ],
+    "tese": {
+      "frase": "Se quisermos almas artificiais, devem ser iguais, não ferramentas.",
+      "contra": "Criar um igual traz deveres que ainda não sabemos cumprir."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
+  },
+  {
+    "id": "jimenez-imago",
+    "titulo": "Inteligência artificial: instrumento, imago Dei ou figura hominis?",
+    "autor": "Luis O. Jiménez-Rodríguez, SJ",
+    "fonte": "Estudios Eclesiásticos",
+    "data": "2026-05-01",
+    "idioma": "inglês",
+    "campo": "IA e Princípios Bíblicos",
+    "minutos": 55,
+    "pdf": true,
+    "url": "https://revistas.comillas.edu/estudioseclesiasticos/en/article/download/23979/20908/61631",
+    "intro": [
+      [
+        {
+          "t": "Artigo acadêmico que pergunta se a IA pode ser imagem de Deus. O autor considera esse caso fraco e propõe vê-la como "
+        },
+        {
+          "t": "figura do ser humano",
+          "m": "tese"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Ferramenta, imagem de Deus ou figura humana",
+      "Espírito é mais que informação"
+    ],
+    "tese": {
+      "frase": "A IA é figura do humano, não imagem de Deus.",
+      "contra": "Se ela é só instrumento, falar em figura humana já concede demais."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
+  },
+  {
+    "id": "bariach-sem-mente",
+    "titulo": "Why AI Doesn’t Need A ‘Mind’ To Matter",
+    "autor": "Ben Bariach",
+    "fonte": "Noema",
+    "data": "2026-02-24",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 12,
+    "url": "https://www.noemamag.com/why-ai-doesnt-need-a-mind-to-matter/",
+    "intro": [
+      [
+        {
+          "t": "Bariach, pesquisador em Oxford e do setor de IA, defende que "
+        },
+        {
+          "t": "o que a IA faz importa, tenha ela mente ou não",
+          "m": "tese"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "A discussão sobre mente distrai do comportamento",
+      "Agir no mundo muda o risco"
+    ],
+    "tese": {
+      "frase": "Não é preciso ter mente para causar consequências.",
+      "contra": "Sem saber o que há por dentro, prever o comportamento fica mais difícil."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
+  }
+]

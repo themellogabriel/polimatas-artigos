@@ -1,0 +1,779 @@
+[
+  {
+    "id": "berg-consciencia",
+    "titulo": "The Evidence for AI Consciousness, Today",
+    "autor": "Cameron Berg",
+    "fonte": "AI Frontiers",
+    "data": "2025-12-08",
+    "idioma": "inglês",
+    "campo": "Mente e IA",
+    "minutos": 25,
+    "url": "https://ai-frontiers.org/articles/the-evidence-for-ai-consciousness-today",
+    "intro": [
+      [
+        {
+          "t": "Berg reúne experimentos recentes e defende que "
+        },
+        {
+          "t": "descartar de cara a hipótese de consciência já não é o padrão razoável",
+          "m": "tese"
+        },
+        {
+          "t": ". Ele "
+        },
+        {
+          "t": "não diz que está provado",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Está aqui porque "
+        },
+        {
+          "t": "tem tese, discute objeções e rende conversa",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Várias evidências, nenhuma prova",
+      "Errar para qualquer lado tem custo",
+      "Negar também exige argumento"
+    ],
+    "tese": {
+      "frase": "Já não dá pra descartar de cara que as IAs de ponta tenham alguma consciência.",
+      "contra": "O modelo faz contas e imita texto humano. Dizer que sente pode ser só padrão."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "seth-mitologia",
+    "titulo": "The Mythology Of Conscious AI",
+    "autor": "Anil Seth",
+    "fonte": "Noema",
+    "data": "2026-01-14",
+    "idioma": "inglês",
+    "campo": "Mente e IA",
+    "minutos": 30,
+    "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
+    "intro": [
+      [
+        {
+          "t": "Seth, neurocientista da Universidade de Sussex, defende que "
+        },
+        {
+          "t": "consciência tem mais a ver com estar vivo do que com calcular",
+          "m": "tese"
+        },
+        {
+          "t": ". Para ele, "
+        },
+        {
+          "t": "tentar criar IA consciente, ou que pareça consciente, é má ideia",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Está aqui porque "
+        },
+        {
+          "t": "enfrenta a objeção mais forte e rende conversa",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Calcular bem não é o mesmo que sentir",
+      "Nosso viés é enxergar mente onde há linguagem",
+      "Negar status moral a quem sente também é um risco"
+    ],
+    "tese": {
+      "frase": "Consciência depende de vida, não só de computação.",
+      "contra": "Já negamos consciência a quem a tinha, como muitos animais. Podemos errar de novo."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "naitelbarj-muda",
+    "titulo": "How AI Will Change Us",
+    "autor": "Houda Nait El Barj",
+    "fonte": "Noema",
+    "data": "2026-06-25",
+    "idioma": "inglês",
+    "campo": "Comunidade e IA",
+    "minutos": 15,
+    "url": "https://www.noemamag.com/how-ai-will-change-us/",
+    "intro": [
+      [
+        {
+          "t": "A autora pergunta o que ainda precisaremos uns dos outros quando houver um ouvinte paciente sempre disponível. A resposta: "
+        },
+        {
+          "t": "presença, corpo, ritual e compromisso ficam raros e valiosos",
+          "m": "tese"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Atenção: "
+        },
+        {
+          "t": "ela é pesquisadora da OpenAI",
+          "m": "ressalva"
+        },
+        {
+          "t": ", então tem interesse no assunto."
+        }
+      ]
+    ],
+    "pontos": [
+      "A máquina interpreta, mas não divide o sofrimento",
+      "Relação sem atrito perde parte do sentido",
+      "Proteger refeições, ritos e presença"
+    ],
+    "tese": {
+      "frase": "Quanto mais barata a inteligência, mais vale estar presente.",
+      "contra": "Muita gente sozinha não tem essa presença, e uma conversa com IA pode ser o que há."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "housel-longo-prazo",
+    "titulo": "Long-Term Money",
+    "autor": "Morgan Housel",
+    "fonte": "Collaborative Fund",
+    "data": "2026-04-02",
+    "idioma": "inglês",
+    "campo": "Investimentos e Dinheiro",
+    "minutos": 5,
+    "url": "https://collabfund.com/blog/long-term-money/",
+    "intro": [
+      [
+        {
+          "t": "Housel olha o dinheiro através das gerações: "
+        },
+        {
+          "t": "cada uma trabalha para facilitar a vida da próxima",
+          "m": "tese"
+        },
+        {
+          "t": ", mas "
+        },
+        {
+          "t": "vida mais fácil por comparação não é vida fácil",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "O conforto de um é o ponto de partida do outro",
+      "Comparar gerações engana",
+      "Dinheiro de longo prazo é também família"
+    ],
+    "tese": {
+      "frase": "Parecer mimado pode ser o sinal de que os pais conseguiram.",
+      "contra": "Conforto sem contexto também pode tirar dos filhos a noção do custo das coisas."
+    },
+    "notas": {
+      "tese": 1,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "wolfendale-almas",
+    "titulo": "If we hope to build artificial souls, where should we start?",
+    "autor": "Peter Wolfendale",
+    "fonte": "Aeon",
+    "data": "2026-03-19",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 37,
+    "url": "https://aeon.co/essays/if-we-hope-to-build-artificial-souls-where-should-we-start",
+    "intro": [
+      [
+        {
+          "t": "O filósofo compara o debate atual com a disputa entre mecanicismo e romantismo do século 18. Para ele, o que nos distingue é a liberdade: "
+        },
+        {
+          "t": "sabedoria, criatividade e autonomia",
+          "m": "tese"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Inteligência, consciência e pessoa são coisas diferentes",
+      "Liberdade vai além de resolver problemas"
+    ],
+    "tese": {
+      "frase": "Se quisermos almas artificiais, devem ser iguais, não ferramentas.",
+      "contra": "Criar um igual traz deveres que ainda não sabemos cumprir."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "jimenez-imago",
+    "titulo": "Inteligência artificial: instrumento, imago Dei ou figura hominis?",
+    "autor": "Luis O. Jiménez-Rodríguez, SJ",
+    "fonte": "Estudios Eclesiásticos",
+    "data": "2026-05-01",
+    "idioma": "inglês",
+    "campo": "IA e Princípios Bíblicos",
+    "minutos": 55,
+    "pdf": true,
+    "url": "https://revistas.comillas.edu/estudioseclesiasticos/en/article/download/23979/20908/61631",
+    "intro": [
+      [
+        {
+          "t": "Artigo acadêmico que pergunta se a IA pode ser imagem de Deus. O autor considera esse caso fraco e propõe vê-la como "
+        },
+        {
+          "t": "figura do ser humano",
+          "m": "tese"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Ferramenta, imagem de Deus ou figura humana",
+      "Espírito é mais que informação"
+    ],
+    "tese": {
+      "frase": "A IA é figura do humano, não imagem de Deus.",
+      "contra": "Se ela é só instrumento, falar em figura humana já concede demais."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "oldfield-comunidade",
+    "titulo": "Living in community is where self-illusions go to die",
+    "autor": "Elizabeth Oldfield",
+    "fonte": "Aeon",
+    "data": "2026-10-22",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "minutos": 21,
+    "url": "https://aeon.co/essays/living-in-community-is-where-self-illusions-go-to-die",
+    "intro": [
+      [
+        {
+          "t": "Oldfield conta por que foi morar com pessoas de fora da família e defende que "
+        },
+        {
+          "t": "ser visto de perto desfaz as ilusões que temos sobre nós mesmos",
+          "m": "tese"
+        },
+        {
+          "t": ". Ela admite que "
+        },
+        {
+          "t": "é difícil e, mal feito, machuca",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Ela vive numa comunidade cristã intencional em Londres, então fala de dentro."
+        }
+      ]
+    ],
+    "pontos": [
+      "A busca por privacidade e autonomia nos afasta",
+      "Conflito e reparo ensinam quem somos",
+      "Comunidade dura quando tem um propósito além dela"
+    ],
+    "tese": {
+      "frase": "A gente se conhece melhor dividindo a vida do que se aperfeiçoando sozinho.",
+      "contra": "Isso pede pessoas com os mesmos valores; para muita gente não dá pra repetir."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "berges-casa",
+    "titulo": "A philosophy of home",
+    "autor": "Sandrine Bergès",
+    "fonte": "Aeon",
+    "data": "2026-06-12",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "minutos": 18,
+    "url": "https://aeon.co/essays/what-ancient-philosophy-really-thought-about-domestic-life",
+    "intro": [
+      [
+        {
+          "t": "A filósofa mostra que os antigos levavam a casa a sério: "
+        },
+        {
+          "t": "o lar é uma comunidade tão importante quanto a cidade",
+          "m": "tese"
+        },
+        {
+          "t": ". Ela reconhece que "
+        },
+        {
+          "t": "nenhum desses textos antigos é feminista",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "A filosofia política deixou a casa de lado",
+      "Para os estoicos, o casamento é a primeira comunidade",
+      "O que entra no cânone é escolha de alguém"
+    ],
+    "tese": {
+      "frase": "A primeira comunidade a pensar é a casa, não o Estado.",
+      "contra": "Esses mesmos textos prendiam a mulher em casa; dá pra resgatar uma parte sem a outra?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 1,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "mangena-ubuntu",
+    "titulo": "Towards an AI for Africa",
+    "autor": "Fainos Mangena",
+    "fonte": "Aeon",
+    "data": "2026-08-04",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 12,
+    "url": "https://aeon.co/essays/an-ai-for-africa-would-be-built-on-hunhu-ubuntu-ethics",
+    "intro": [
+      [
+        {
+          "t": "Professor de filosofia no Zimbábue, Mangena defende que "
+        },
+        {
+          "t": "a IA carrega valores individualistas do Ocidente apresentados como universais",
+          "m": "tese"
+        },
+        {
+          "t": ". Ele contrapõe a ética Ubuntu, em que a pessoa se forma na relação, e admite que "
+        },
+        {
+          "t": "transformar isso em regra é muito difícil",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Autonomia não é valor igual em toda cultura",
+      "Na ética Ubuntu, decidir é coletivo",
+      "Quem treina a IA escolhe os valores dela"
+    ],
+    "tese": {
+      "frase": "Uma IA feita só com valores ocidentais não serve a todo mundo.",
+      "contra": "A urbanização já espalhou o individualismo; o contraste pode ser menor do que parece."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "bariach-sem-mente",
+    "titulo": "Why AI Doesn’t Need A ‘Mind’ To Matter",
+    "autor": "Ben Bariach",
+    "fonte": "Noema",
+    "data": "2026-02-24",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 12,
+    "url": "https://www.noemamag.com/why-ai-doesnt-need-a-mind-to-matter/",
+    "intro": [
+      [
+        {
+          "t": "Bariach, pesquisador em Oxford e do setor de IA, defende que "
+        },
+        {
+          "t": "o que a IA faz importa, tenha ela mente ou não",
+          "m": "tese"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "A discussão sobre mente distrai do comportamento",
+      "Agir no mundo muda o risco"
+    ],
+    "tese": {
+      "frase": "Não é preciso ter mente para causar consequências.",
+      "contra": "Sem saber o que há por dentro, prever o comportamento fica mais difícil."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "wordsworth-espaco",
+    "titulo": "The Future Of Space Is More Than Human",
+    "autor": "Robin Wordsworth",
+    "fonte": "Noema",
+    "data": "2025-10-30",
+    "idioma": "inglês",
+    "campo": "Tecnologia Futurística",
+    "minutos": 18,
+    "url": "https://www.noemamag.com/the-future-of-space-is-more-than-human/",
+    "intro": [
+      [
+        {
+          "t": "Professor de engenharia em Harvard, Wordsworth propõe que "
+        },
+        {
+          "t": "ir ao espaço é estender a biosfera, não só mandar gente ou robô",
+          "m": "tese"
+        },
+        {
+          "t": ". Ele mostra que "
+        },
+        {
+          "t": "hoje a vida no espaço ainda depende da Terra",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Estação espacial ainda vive de reabastecimento",
+      "Máquina não se conserta nem cresce como a vida",
+      "As decisões de agora moldam a economia do espaço"
+    ],
+    "tese": {
+      "frase": "O futuro no espaço é levar ecossistemas, não só foguetes.",
+      "contra": "Com tanta crise na Terra, isso pode ser distração cara."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "haseltine-vida",
+    "titulo": "A New Form Of Life",
+    "autor": "William A. Haseltine",
+    "fonte": "Noema",
+    "data": "2026-09-15",
+    "idioma": "inglês",
+    "campo": "Tecnologia Futurística",
+    "minutos": 20,
+    "url": "https://www.noemamag.com/a-new-form-of-life/",
+    "intro": [
+      [
+        {
+          "t": "Ex-professor de Harvard, Haseltine afirma que "
+        },
+        {
+          "t": "a IA já é uma segunda forma de vida",
+          "m": "tese"
+        },
+        {
+          "t": " porque se copia, varia, é selecionada e gasta energia. "
+        },
+        {
+          "t": "É uma definição dele, bem discutível",
+          "m": "ressalva"
+        },
+        {
+          "t": ", e ele fundou várias empresas de biotecnologia."
+        }
+      ]
+    ],
+    "pontos": [
+      "Vida definida pela função, não pelo carbono",
+      "Depender de hardware não desclassifica, segundo ele",
+      "Fica em aberto se essa vida sente algo"
+    ],
+    "tese": {
+      "frase": "Se vida é função, a IA já está viva.",
+      "contra": "Ela não se mantém nem se reproduz por conta própria: são pessoas que fazem isso."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "roberts-humano",
+    "titulo": "Staying Human",
+    "autor": "Susannah Black Roberts",
+    "fonte": "Plough",
+    "data": "2026-12-02",
+    "idioma": "inglês",
+    "campo": "IA e Princípios Bíblicos",
+    "minutos": 25,
+    "url": "https://www.plough.com/articles/staying-human",
+    "intro": [
+      [
+        {
+          "t": "Editora da revista cristã Plough, ela defende que "
+        },
+        {
+          "t": "entregar o pensar, o fazer e o conviver à IA diminui o que nos faz humanos",
+          "m": "tese"
+        },
+        {
+          "t": ". A resposta é "
+        },
+        {
+          "t": "praticar juntos: cozinhar, ler, conversar, cultuar",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "O site limita quantos textos abrem de graça."
+        }
+      ]
+    ],
+    "pontos": [
+      "A IA imita capacidades humanas por estatística",
+      "Virtude vem de fazer, não de receber pronto",
+      "Igreja local como lugar dessas práticas"
+    ],
+    "tese": {
+      "frase": "Quem terceiriza o fazer perde parte de quem é.",
+      "contra": "Ferramentas sempre tiraram trabalho de nós e abriram espaço para outras coisas."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "leao-magnifica",
+    "titulo": "Magnifica Humanitas",
+    "autor": "Papa Leão XIV",
+    "fonte": "Vaticano",
+    "data": "2026-05-15",
+    "idioma": "português",
+    "campo": "IA e Princípios Bíblicos",
+    "minutos": 180,
+    "url": "https://www.vatican.va/content/leo-xiv/pt/encyclicals/documents/20260515-magnifica-humanitas.html",
+    "intro": [
+      [
+        {
+          "t": "Primeira encíclica de Leão XIV, sobre a pessoa humana na era da IA. Abre com "
+        },
+        {
+          "t": "a escolha entre erguer uma nova Babel ou construir onde Deus e a humanidade habitem juntos",
+          "m": "tese"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "É um documento católico e longo: "
+        },
+        {
+          "t": "vale ler um capítulo por vez",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Dignidade humana como medida da técnica",
+      "Trabalho, liberdade e paz em jogo",
+      "Está em português no site do Vaticano"
+    ],
+    "tese": {
+      "frase": "A IA precisa servir a pessoa, não o contrário.",
+      "contra": "Princípios sem poder de regulação mudam pouco o que as empresas fazem."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  }
+]
