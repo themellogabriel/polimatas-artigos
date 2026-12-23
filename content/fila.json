@@ -140,5 +140,73 @@
       "gratis": true
     },
     "motivo": "nota 10"
+  },
+  {
+    "id": "cid-assinatura",
+    "titulo": "A responsabilidade como assinatura: Defendendo o uso irrestrito de inteligência artificial",
+    "autor": "Rodrigo Cid",
+    "fonte": "Analytica - Revista de Filosofia",
+    "data": "2026-12-08",
+    "idioma": "português",
+    "campo": "Filosofia e IA",
+    "minutos": 45,
+    "url": "https://revistas.ufrj.br/index.php/analytica/article/view/72923",
+    "intro": [
+      [
+        {
+          "t": "Cid, professor de filosofia na UFOP, defende que "
+        },
+        {
+          "t": "o uso de IA na produção intelectual pode ser livre se uma pessoa com domínio do assunto assinar e responder pelo resultado",
+          "m": "tese"
+        },
+        {
+          "t": ". Atenção: "
+        },
+        {
+          "t": "esta apresentação se baseia só no resumo da revista",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Está aqui porque "
+        },
+        {
+          "t": "toma uma posição clara e responde a objeções",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Quem assina responde pelo resultado",
+      "Proibir ou traçar limites tem dificuldades",
+      "O escrutínio público faz parte da proposta"
+    ],
+    "tese": {
+      "frase": "Com alguém competente assinando e respondendo por ele, o uso de IA no trabalho intelectual não precisa de limites prévios.",
+      "contra": "Quem assina pode não ter como conferir o que não produziu. A assinatura sozinha não garante entendimento."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "duvida": "só a página da revista e o resumo foram lidos; o PDF completo não abriu nesta rodada",
+    "motivo": "só a página da revista e o resumo foram lidos; o PDF completo não abriu nesta rodada"
   }
 ]

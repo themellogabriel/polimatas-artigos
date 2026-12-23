@@ -775,5 +775,138 @@
       "data": true,
       "gratis": true
     }
+  },
+  {
+    "id": "osullivan-divida",
+    "titulo": "Intellectual Debt After Generative AI",
+    "autor": "James O'Sullivan",
+    "fonte": "Noema",
+    "data": "2026-12-03",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 18,
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "intro": [
+      [
+        {
+          "t": "O'Sullivan, professor na University College Cork, defende que "
+        },
+        {
+          "t": "aceitar respostas que ninguém entende cria uma dívida que só se paga quando alguém responde por elas",
+          "m": "tese"
+        },
+        {
+          "t": ". Vale ler sabendo que "
+        },
+        {
+          "t": "parte das evidências ainda é inicial",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Está aqui porque "
+        },
+        {
+          "t": "dá nome a um problema do dia a dia e rende conversa sobre responsabilidade",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Usar sem entender acumula dívida",
+      "Alguém precisa saber explicar e corrigir",
+      "O problema também é das instituições"
+    ],
+    "tese": {
+      "frase": "Sem uma pessoa que possa explicar e corrigir o que a IA entregou, a dívida fica sem garantia.",
+      "contra": "Já confiamos em médicos e engenheiros sem conferir o trabalho deles. Se a resposta está certa, por que exigir mais?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "cid-assinatura",
+    "titulo": "A responsabilidade como assinatura: Defendendo o uso irrestrito de inteligência artificial",
+    "autor": "Rodrigo Cid",
+    "fonte": "Analytica - Revista de Filosofia",
+    "data": "2026-12-08",
+    "idioma": "português",
+    "campo": "Filosofia e IA",
+    "minutos": 45,
+    "url": "https://revistas.ufrj.br/index.php/analytica/article/view/72923",
+    "intro": [
+      [
+        {
+          "t": "Cid, professor de filosofia na UFOP, defende que "
+        },
+        {
+          "t": "o uso de IA na produção intelectual pode ser livre se uma pessoa com domínio do assunto assinar e responder pelo resultado",
+          "m": "tese"
+        },
+        {
+          "t": ". Atenção: "
+        },
+        {
+          "t": "esta apresentação se baseia só no resumo da revista",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Está aqui porque "
+        },
+        {
+          "t": "toma uma posição clara e responde a objeções",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Quem assina responde pelo resultado",
+      "Proibir ou traçar limites tem dificuldades",
+      "O escrutínio público faz parte da proposta"
+    ],
+    "tese": {
+      "frase": "Com alguém competente assinando e respondendo por ele, o uso de IA no trabalho intelectual não precisa de limites prévios.",
+      "contra": "Quem assina pode não ter como conferir o que não produziu. A assinatura sozinha não garante entendimento."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "duvida": "só a página da revista e o resumo foram lidos; o PDF completo não abriu nesta rodada"
   }
 ]

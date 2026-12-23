@@ -1,5 +1,71 @@
 [
   {
+    "id": "osullivan-divida",
+    "titulo": "Intellectual Debt After Generative AI",
+    "autor": "James O'Sullivan",
+    "fonte": "Noema",
+    "data": "2026-12-03",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 18,
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "intro": [
+      [
+        {
+          "t": "O'Sullivan, professor na University College Cork, defende que "
+        },
+        {
+          "t": "aceitar respostas que ninguém entende cria uma dívida que só se paga quando alguém responde por elas",
+          "m": "tese"
+        },
+        {
+          "t": ". Vale ler sabendo que "
+        },
+        {
+          "t": "parte das evidências ainda é inicial",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Está aqui porque "
+        },
+        {
+          "t": "dá nome a um problema do dia a dia e rende conversa sobre responsabilidade",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Usar sem entender acumula dívida",
+      "Alguém precisa saber explicar e corrigir",
+      "O problema também é das instituições"
+    ],
+    "tese": {
+      "frase": "Sem uma pessoa que possa explicar e corrigir o que a IA entregou, a dívida fica sem garantia.",
+      "contra": "Já confiamos em médicos e engenheiros sem conferir o trabalho deles. Se a resposta está certa, por que exigir mais?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
     "id": "roberts-humano",
     "titulo": "Staying Human",
     "autor": "Susannah Black Roberts",
