@@ -1,5 +1,59 @@
 [
   {
+    "id": "frazier-voz-publica",
+    "titulo": "How to Give the Public a Say in AI Company Governance",
+    "autor": "Kevin Frazier",
+    "fonte": "AI Frontiers",
+    "data": "2026-12-10",
+    "idioma": "inglês",
+    "campo": "Comunidade e IA",
+    "minutos": 8,
+    "url": "https://ai-frontiers.org/articles/how-to-give-the-public-a-say-in-ai-company-governance",
+    "intro": [
+      [
+        {
+          "t": "Pesquisador de direito e inovação em IA na Universidade do Texas, Frazier defende que "
+        },
+        {
+          "t": "o público deveria ter voto e assento no comando das empresas de IA",
+          "m": "tese"
+        },
+        {
+          "t": ", por meio de um tipo especial de ação sem direito a lucro. "
+        },
+        {
+          "t": "É uma proposta para testar; o próprio autor admite que pode falhar",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Quem controla os votos controla o rumo da empresa",
+      "A sugestão é uma ação do público, guardada por um fundo com essa finalidade",
+      "O teste teria prazo e critérios de revisão"
+    ],
+    "tese": {
+      "frase": "Se a IA afeta todo mundo, o público precisa de voz dentro de quem a constrói.",
+      "contra": "Um voto minoritário pode virar enfeite, sem força contra a pressão do mercado e sem regra pública por trás."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
     "id": "osullivan-divida",
     "titulo": "Intellectual Debt After Generative AI",
     "autor": "James O'Sullivan",

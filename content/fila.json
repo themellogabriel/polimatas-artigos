@@ -266,5 +266,117 @@
     },
     "tipo": "cientifico",
     "motivo": "nota 10"
+  },
+  {
+    "id": "yan-reciprocidade",
+    "titulo": "Connection as a cooperation problem: reciprocity, incentives, and inclusion in AI for social wellbeing",
+    "autor": "Lu Yan",
+    "fonte": "Frontiers in Computer Science",
+    "data": "2026-12-23",
+    "idioma": "inglês",
+    "campo": "Comunidade e IA",
+    "tipo": "cientifico",
+    "minutos": 25,
+    "url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.2052771/full",
+    "intro": [
+      [
+        {
+          "t": "Artigo conceitual, que não mediu pessoas. Argumenta que "
+        },
+        {
+          "t": "a IA social só ajuda quando quem a controla ganha com os laços humanos do usuário, e não com o tempo de tela",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "Não traz dados próprios e se apoia em pesquisas ainda recentes e curtas",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Companhia que não pede nada em troca pode ocupar o lugar de laços de mão dupla",
+      "Propõe medir se os vínculos humanos cresceram",
+      "Mira o incentivo de quem faz o produto, não só o aviso ao usuário"
+    ],
+    "tese": {
+      "frase": "Para saber se uma IA de companhia faz bem, pergunte quem ganha quando você se afasta dela.",
+      "contra": "Pessoas sozinhas podem procurar a máquina por já não terem laços, e o artigo não testa o que propõe."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "duvida": "a página não mostra o currículo do autor, só a afiliação a uma empresa (SVG Capital), sem explicar o que ela faz",
+    "motivo": "a página não mostra o currículo do autor, só a afiliação a uma empresa (SVG Capital), sem explicar o que ela faz"
+  },
+  {
+    "id": "baynham-empatia",
+    "titulo": "The End Of Empathy",
+    "autor": "Jacob Baynham",
+    "fonte": "Noema",
+    "data": "2026-12-17",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "minutos": 30,
+    "url": "https://www.noemamag.com/the-end-of-empathy",
+    "intro": [
+      [
+        {
+          "t": "Jornalista e professor da Universidade de Montana, Baynham responde a quem trata a empatia como fraqueza. Reconhece que ela é parcial, mas sustenta que "
+        },
+        {
+          "t": "vale a pena defendê-la e cultivá-la",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "O texto toma partido na política dos Estados Unidos e resume pouco o outro lado",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Empatia tem muitas definições",
+      "Sentimos mais por quem é do nosso grupo",
+      "Cansaço e vida online a enfraquecem"
+    ],
+    "tese": {
+      "frase": "Empatia falha, mas abandoná-la custa mais que corrigi-la.",
+      "contra": "Críticos dizem que ela é parcial e manipulável, e que a compaixão com razão orienta melhor."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
   }
 ]
