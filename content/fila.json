@@ -378,5 +378,61 @@
       "gratis": true
     },
     "motivo": "nota 10"
+  },
+  {
+    "id": "ishiguro-passeio",
+    "titulo": "Does pet ownership facilitate social relationships? The crucial role of dog-walking habits and pet type diversity",
+    "autor": "Itaru Ishiguro",
+    "fonte": "PLOS ONE",
+    "data": "2026-12-10",
+    "idioma": "inglês",
+    "campo": "Conexão Animal e Pessoa",
+    "tipo": "cientifico",
+    "minutos": 25,
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0360377",
+    "intro": [
+      [
+        {
+          "t": "Pesquisa online no Japão comparou 4.127 pessoas, sem bicho ou com um só tipo, medindo contatos na vizinhança. "
+        },
+        {
+          "t": "Passear com o cachorro esteve ligado a mais conhecidos e conversas casuais na rua; ter outros bichos, não",
+          "m": "tese"
+        },
+        {
+          "t": ", e nenhum tipo se ligou a ter amigos vizinhos. "
+        },
+        {
+          "t": "Foi uma foto de um só momento, então não dá para saber se o passeio cria o contato ou se gente sociável passeia mais",
+          "m": "ressalva"
+        },
+        {
+          "t": " (financiamento público japonês)."
+        }
+      ]
+    ],
+    "pontos": [
+      "O passeio pesa mais que só ter o bicho",
+      "Contato casual não é o mesmo que amizade",
+      "Vale para o Japão e pode não valer aqui"
+    ],
+    "tese": {
+      "frase": "O cachorro aproxima vizinhos quando leva o dono para a rua.",
+      "contra": "Quem já gosta de sair e conversar pode ser justamente quem passeia mais."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 1,
+      "conversa": 1,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
   }
 ]

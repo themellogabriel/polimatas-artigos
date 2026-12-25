@@ -292,6 +292,60 @@
     }
   },
   {
+    "id": "milanovic-mobilidade",
+    "titulo": "The End Of Upward Mobility",
+    "autor": "Branko Milanović e Nils Gilman",
+    "fonte": "Noema",
+    "data": "2026-09-17",
+    "idioma": "inglês",
+    "campo": "Investimentos e Dinheiro",
+    "minutos": 14,
+    "url": "https://www.noemamag.com/the-end-of-upward-mobility/",
+    "intro": [
+      [
+        {
+          "t": "Milanović, economista da desigualdade, e Gilman, editor da própria Noema, olham para quem ganha muito com salário e com capital ao mesmo tempo. Defendem que "
+        },
+        {
+          "t": "a IA pode acabar com a justificativa de que essa elite está lá por mérito",
+          "m": "tese"
+        },
+        {
+          "t": ", seja porque ela vira casta hereditária, seja porque o salário alto perde valor. "
+        },
+        {
+          "t": "São cenários que dependem de quanto a IA vai substituir o trabalho qualificado, coisa que ninguém sabe ainda",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Importa quem controla o que produz riqueza",
+      "Há dois caminhos: elite que se fecha ou salários que encolhem",
+      "Nos dois, a escada do estudo e do bom emprego perde força"
+    ],
+    "tese": {
+      "frase": "Se o trabalho qualificado deixar de valer, ter patrimônio pesa mais que subir pela carreira.",
+      "contra": "A IA pode complementar o trabalho em vez de substituí-lo, e tecnologias anteriores também criaram ocupações novas."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
     "id": "haseltine-vida",
     "titulo": "A New Form Of Life",
     "autor": "William A. Haseltine",
@@ -842,6 +896,60 @@
       "durabilidade": 2,
       "conversa": 2,
       "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "colby-orcas",
+    "titulo": "Orcas and ourselves",
+    "autor": "Jason Colby",
+    "fonte": "Aeon",
+    "data": "2026-02-09",
+    "idioma": "inglês",
+    "campo": "Conexão Animal e Pessoa",
+    "minutos": 23,
+    "url": "https://aeon.co/essays/orcas-havent-changed-but-our-view-of-the-killer-whale-has",
+    "intro": [
+      [
+        {
+          "t": "Historiador da Universidade de Victoria, no Canadá, e autor de um livro sobre orcas, Colby conta como elas passaram de assassinas a queridas e depois a vingadoras. Sustenta que "
+        },
+        {
+          "t": "quem mudou fomos nós, não as orcas",
+          "m": "tese"
+        },
+        {
+          "t": ", e que o convívio em cativeiro teve grande peso nessa virada. "
+        },
+        {
+          "t": "É história contada por episódios, sem medir a opinião pública, e o pai do autor capturava orcas",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "O nome que damos a um animal revela nossos valores",
+      "Ver de perto mudou o que o público sentia",
+      "Histórias de vingança são interpretação humana"
+    ],
+    "tese": {
+      "frase": "Nossa imagem de um animal diz tanto sobre a cultura de quem olha quanto sobre o animal.",
+      "contra": "Descobertas sobre o comportamento das orcas também mudaram o olhar; não foi só cultura."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 1,
+      "pratica": 0
     },
     "conferido": {
       "link": true,
