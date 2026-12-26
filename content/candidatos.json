@@ -1571,5 +1571,113 @@
       "data": true,
       "gratis": true
     }
+  },
+ {
+  "id": "waldenstrom-heranca",
+  "titulo": "Is inherited wealth bad?",
+  "autor": "Daniel Waldenström",
+  "fonte": "Aeon",
+  "data": "2026-01-29",
+  "idioma": "inglês",
+  "campo": "Investimentos e Dinheiro",
+  "minutos": 18,
+  "url": "https://aeon.co/essays/inherited-wealth-is-a-natural-byproduct-of-a-healthy-growing-economy",
+  "intro": [
+   [
+    {
+     "t": "Professor de economia em um instituto de pesquisa de Estocolmo, Waldenström defende que "
+    },
+    {
+     "t": "o aumento das heranças vem sobretudo de uma economia que enriqueceu e de uma população que envelheceu",
+     "m": "tese"
+    },
+    {
+     "t": ", e que taxar a renda do capital funciona melhor que taxar a herança. "
+    },
+    {
+     "t": "Ele só conta bens transmitidos na morte, e o instituto recebe cerca de um quarto do orçamento da confederação das empresas suecas",
+     "m": "ressalva"
+    },
+    {
+     "t": ", informação que vem do site do instituto, não do ensaio."
+    }
+   ]
+  ],
+  "pontos": [
+   "Herança cresce junto com a riqueza do país",
+   "Entre herdeiros, ela pode até reduzir diferenças",
+   "Imposto sobre herança arrecada pouco"
+  ],
+  "tese": {
+   "frase": "Mais herança não significa, por si só, uma sociedade mais fechada.",
+   "contra": "Educação, contatos e outras vantagens de família ficam fora da conta, e o que se herda ainda pesa muito na riqueza dos filhos."
+  },
+  "notas": {
+   "tese": 2,
+   "autor": 2,
+   "durabilidade": 2,
+   "conversa": 2,
+   "pratica": 0
+  },
+  "conferido": {
+   "link": true,
+   "autor": true,
+   "data": true,
+   "gratis": true
   }
+ },
+ {
+  "id": "wortel-comunidade",
+  "titulo": "Community for the Asocial",
+  "autor": "Daniel Wortel-London",
+  "fonte": "Plough",
+  "data": "2026-11-21",
+  "idioma": "inglês",
+  "campo": "Comunidade",
+  "minutos": 18,
+  "url": "https://www.plough.com/articles/community-for-the-asocial",
+  "intro": [
+   [
+    {
+     "t": "Historiador ligado ao Hannah Arendt Center, Wortel-London conta sua busca por pertencimento em movimentos políticos e na universidade. Conclui que "
+    },
+    {
+     "t": "a aceitação do grupo não cura quem não se aceita, e que só entra bem numa comunidade quem não depende da aprovação dela",
+     "m": "tese"
+    },
+    {
+     "t": ", apoiado em autores religiosos como Buber e Merton. "
+    },
+    {
+     "t": "É um relato pessoal, e uma vida só não prova que o caminho sirva para todos",
+     "m": "ressalva"
+    },
+    {
+     "t": "."
+    }
+   ]
+  ],
+  "pontos": [
+   "Pertencer não resolve a rejeição de si mesmo",
+   "A fonte desse amor não vem do grupo",
+   "Comunidade é algo que se constrói"
+  ],
+  "tese": {
+   "frase": "Quem não precisa da aprovação do grupo fica mais livre para construí-lo.",
+   "contra": "Muita gente só aprende a se aceitar sendo acolhida por outros."
+  },
+  "notas": {
+   "tese": 2,
+   "autor": 1,
+   "durabilidade": 2,
+   "conversa": 2,
+   "pratica": 1
+  },
+  "conferido": {
+   "link": true,
+   "autor": true,
+   "data": true,
+   "gratis": true
+  }
+ }
 ]
