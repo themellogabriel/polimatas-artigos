@@ -1679,5 +1679,167 @@
    "data": true,
    "gratis": true
   }
- }
+ },
+  {
+    "id": "challenger-corpo",
+    "titulo": "Deskilling the body",
+    "autor": "Melanie Challenger",
+    "fonte": "Aeon",
+    "data": "2026-10-13",
+    "idioma": "inglês",
+    "campo": "Psicologia e IA",
+    "minutos": 16,
+    "url": "https://aeon.co/essays/the-more-we-rely-on-tech-the-more-we-deskill-our-bodies",
+    "intro": [
+      [
+        {
+          "t": "Escritora que pesquisa a vida e o lugar humano nela, Challenger defende que "
+        },
+        {
+          "t": "ao entregar ao celular, ao GPS e à IA o que o corpo fazia, perdemos capacidades como orientação, memória e atenção",
+          "m": "tese"
+        },
+        {
+          "t": ", e pede tecnologias que fortaleçam em vez de substituir. "
+        },
+        {
+          "t": "Parte dos estudos citados é pequena, e o que se diz sobre a IA é mais inferência da autora que resultado medido",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "O que o corpo deixa de fazer, ele desaprende",
+      "Comodidade tem um custo que demora a aparecer",
+      "A boa ferramenta aumenta a nossa capacidade"
+    ],
+    "tese": {
+      "frase": "Uma tecnologia deve ser julgada também pelo que ela nos faz deixar de praticar.",
+      "contra": "Toda ferramenta aposentou alguma habilidade, e o tempo e o esforço poupados permitem desenvolver outras."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "siegel-extracao",
+    "titulo": "The End Of Extraction",
+    "autor": "Benjamin Siegel",
+    "fonte": "Noema",
+    "data": "2026-11-19",
+    "idioma": "inglês",
+    "campo": "Tecnologia Futurística",
+    "minutos": 21,
+    "url": "https://www.noemamag.com/the-end-of-extraction/",
+    "intro": [
+      [
+        {
+          "t": "Professor de história na Universidade de Boston, Siegel mostra que substitutos feitos em laboratório já ameaçam quem vive de produtos como cacau, café e farinha de peixe, e defende que "
+        },
+        {
+          "t": "a transição precisa ser planejada, com taxas sobre os substitutos e fundos para os produtores atingidos",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "As comparações históricas juntam setores muito diferentes, e a proposta é um esboço, sem cálculo",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Substituir a natureza é uma história antiga",
+      "Quem produz a matéria-prima costuma pagar a conta",
+      "A transição pode ser desenhada antes do colapso"
+    ],
+    "tese": {
+      "frase": "Quem ganha com o substituto deveria ajudar a pagar a saída de quem ele deixa sem sustento.",
+      "contra": "Taxar o substituto encarece uma alternativa que pode poupar terra e mar, e o dinheiro pode não chegar aos produtores."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "weatherby-trapaceiro",
+    "titulo": "Is AI a Trickster God?",
+    "autor": "Leif Weatherby",
+    "fonte": "Plough",
+    "data": "2026-12-16",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 13,
+    "url": "https://www.plough.com/articles/is-ai-a-trickster-god",
+    "intro": [
+      [
+        {
+          "t": "Nesta entrevista a Susannah Black Roberts, Weatherby, professor na Universidade de Nova York, argumenta que "
+        },
+        {
+          "t": "os modelos de linguagem participam da cultura, mas não a substituem, e que tratá-los como deus ou trapaceiro é projetar neles uma metafísica",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "É uma conversa, com frases de polêmica e sem dados, que também divulga o livro dele",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Definir o humano pelo que a máquina não faz é frágil",
+      "A mente humana é social e cultural",
+      "Entender nas humanidades é diferente de calcular"
+    ],
+    "tese": {
+      "frase": "A IA entra na cultura sem tomar o lugar de quem a interpreta.",
+      "contra": "Se as máquinas produzirem grande parte dos textos, elas podem moldar a cultura mais do que só participar dela."
+    },
+    "notas": {
+      "tese": 1,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  }
 ]

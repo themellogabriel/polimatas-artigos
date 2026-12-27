@@ -434,5 +434,60 @@
       "gratis": true
     },
     "motivo": "nota 10"
+  },
+  {
+    "id": "weatherby-trapaceiro",
+    "titulo": "Is AI a Trickster God?",
+    "autor": "Leif Weatherby",
+    "fonte": "Plough",
+    "data": "2026-12-16",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 13,
+    "url": "https://www.plough.com/articles/is-ai-a-trickster-god",
+    "intro": [
+      [
+        {
+          "t": "Nesta entrevista a Susannah Black Roberts, Weatherby, professor na Universidade de Nova York, argumenta que "
+        },
+        {
+          "t": "os modelos de linguagem participam da cultura, mas não a substituem, e que tratá-los como deus ou trapaceiro é projetar neles uma metafísica",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "É uma conversa, com frases de polêmica e sem dados, que também divulga o livro dele",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Definir o humano pelo que a máquina não faz é frágil",
+      "A mente humana é social e cultural",
+      "Entender nas humanidades é diferente de calcular"
+    ],
+    "tese": {
+      "frase": "A IA entra na cultura sem tomar o lugar de quem a interpreta.",
+      "contra": "Se as máquinas produzirem grande parte dos textos, elas podem moldar a cultura mais do que só participar dela."
+    },
+    "notas": {
+      "tese": 1,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
   }
 ]
