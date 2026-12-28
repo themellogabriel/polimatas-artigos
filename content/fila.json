@@ -489,5 +489,62 @@
       "gratis": true
     },
     "motivo": "nota 10"
+  },
+  {
+    "id": "gomes-dignidade",
+    "titulo": "A dignidade humana na era da inteligência artificial à luz da Magnifica Humanitas",
+    "autor": "Tiago de Fraga Gomes, Clelia Peretti, Luiz Carlos Susin e outros",
+    "fonte": "Revista Opinião Filosófica",
+    "data": "2026-09-28",
+    "idioma": "português",
+    "campo": "IA e Princípios Bíblicos",
+    "tipo": "cientifico",
+    "pdf": true,
+    "minutos": 35,
+    "url": "https://www.opiniaofilosofica.org/index.php/opiniaofilosofica/article/download/1374/1025/3504",
+    "intro": [
+      [
+        {
+          "t": "Cinco pesquisadores da PUCRS argumentam que "
+        },
+        {
+          "t": "a dignidade humana vem do que a pessoa é, e não do seu desempenho ou utilidade",
+          "m": "tese"
+        },
+        {
+          "t": ", e tiram daí critérios para governar a IA. "
+        },
+        {
+          "t": "É um estudo teológico e bibliográfico, que não mede efeitos da IA e se apoia muito numa encíclica",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "A pessoa vem antes do desempenho",
+      "Sistemas de IA não são iguais morais das pessoas",
+      "Pedem transparência, revisão humana e proteção dos vulneráveis"
+    ],
+    "tese": {
+      "frase": "O valor de uma pessoa não se mede pelo que ela produz.",
+      "contra": "Critérios tão amplos, fundados numa tradição religiosa, podem não convencer quem está fora dela nem decidir casos concretos."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 1,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
   }
 ]

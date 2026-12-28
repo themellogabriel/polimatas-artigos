@@ -454,6 +454,114 @@
     }
   },
   {
+    "id": "mudd-razao",
+    "titulo": "Reason is more than a tool",
+    "autor": "Sasha Mudd",
+    "fonte": "Aeon",
+    "data": "2026-10-01",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 16,
+    "url": "https://aeon.co/essays/why-real-intelligence-is-something-more-than-optimisation",
+    "intro": [
+      [
+        {
+          "t": "Mudd, professora de filosofia na Pontifícia Universidade Católica do Chile, defende que "
+        },
+        {
+          "t": "inteligência não é só otimizar: razão é também julgar se um objetivo merece ser perseguido",
+          "m": "tese"
+        },
+        {
+          "t": ", e que, sem esse julgamento, os fins passam para quem controla o sistema. "
+        },
+        {
+          "t": "É um argumento filosófico, apoiado numa leitura de Kant, sem teste empírico",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Otimizar um alvo não é o mesmo que escolher o alvo",
+      "Agir sozinho não é governar a si mesmo",
+      "O risco inclui as pessoas se ajustarem às máquinas"
+    ],
+    "tese": {
+      "frase": "Quem só calcula o melhor meio ainda não exerceu a razão inteira.",
+      "contra": "Também se discute entre humanos quais fins valem, então exigir esse julgamento pode não dizer como construir ou regular uma máquina."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "landemore-assembleia",
+    "titulo": "Let The People Set The Pace Of Frontier AI",
+    "autor": "Hélène Landemore e Audrey Tang",
+    "fonte": "Noema",
+    "data": "2026-09-23",
+    "idioma": "inglês",
+    "campo": "Comunidade e IA",
+    "minutos": 16,
+    "url": "https://www.noemamag.com/let-the-people-decide-the-pace-of-frontier-ai/",
+    "intro": [
+      [
+        {
+          "t": "Landemore, cientista política de Yale, e Tang, ex-ministra digital de Taiwan, propõem "
+        },
+        {
+          "t": "uma assembleia global de cidadãos sorteados para servir de testemunha na corrida da IA",
+          "m": "tese"
+        },
+        {
+          "t": ", com acesso a avaliações e direito a resposta de laboratórios e governos. "
+        },
+        {
+          "t": "Tang participou de iniciativas que o texto usa como exemplo, e nada garante que as potências aceitem a assembleia",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Ninguém freia sozinho se o rival pode não frear",
+      "Sorteio não dá legitimidade por si só",
+      "Quem recebe uma recomendação teria de responder em público"
+    ],
+    "tese": {
+      "frase": "Para frear a corrida da IA falta uma testemunha em que os rivais confiem.",
+      "contra": "Sem poder de obrigar, a assembleia pode ser ouvida com cortesia e ignorada."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
     "id": "milanovic-mobilidade",
     "titulo": "The End Of Upward Mobility",
     "autor": "Branko Milanović e Nils Gilman",
