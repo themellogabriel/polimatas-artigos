@@ -23,12 +23,13 @@ Quem usa o app pode desligar os científicos, então todo campo precisa continua
 - Abrir a página de cada candidato e conferir ali: link abre de graça, autor, data e título. Nunca preencher de memória.
 - Publicado a partir de 01/10/2025.
 - Sem propaganda, lista de dicas ou notícia rasa.
+- Sem relato pessoal que para na percepção. Teste: dá para escrever em uma frase uma tese que alguém inteligente poderia contestar, e que o texto sustenta com argumento além da experiência de quem escreve? Se não, não entra, por melhor que seja o autor ou o tema. (Retorno de leitor sobre `wortel-comunidade`: relato interessante, visão de mundo rasa, a tese não veio.)
 - Preferir a página do artigo ao PDF (o tradutor do app só funciona em página). PDF só se não houver página aberta, com `"pdf": true`.
 - NUNCA coach brasileiro focado em vender produto ou curso.
 - Não repetir link ou id que já está em `content/candidatos.json`.
 
 ## Notas (0, 1 ou 2), sem inflar
-tese (há uma ideia defendida?), autor (bagagem), durabilidade, conversa (rende escrita e debate?), pratica.
+tese (há uma ideia defendida com argumento? 2 só se ela ensina algo que não é senso comum), autor (bagagem), durabilidade, conversa (rende escrita e debate?), pratica.
 Total = tese*2 + autor*2 + durabilidade + conversa + pratica. 11+ publica; 10 ou dúvida fica na fila.
 Dúvida real (conflito de interesse grave, fonte incerta): preencher o campo `duvida`.
 
