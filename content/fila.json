@@ -546,5 +546,122 @@
       "gratis": true
     },
     "motivo": "nota 10"
+  },
+  {
+    "id": "greslehner-ferramenta",
+    "titulo": "AI is a good scientific tool – no more, but also no less",
+    "autor": "Gregor Greslehner",
+    "fonte": "Aeon",
+    "data": "2026-12-15",
+    "idioma": "inglês",
+    "campo": "Filosofia e IA",
+    "minutos": 14,
+    "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+    "intro": [
+      [
+        {
+          "t": "Um filósofo da ciência usa o caso do AlphaFold para argumentar que "
+        },
+        {
+          "t": "prever bem um resultado não é o mesmo que explicar como ele acontece",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "A definição de problema resolvido que ele adota é discutível, e algumas afirmações aparecem sem fonte",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Prever a forma de uma proteína não explica o dobramento",
+      "A IA rende quando o problema cabe em muitos dados de entrada e saída",
+      "Escolher perguntas e interpretar segue sendo trabalho humano"
+    ],
+    "tese": {
+      "frase": "A IA é uma boa ferramenta científica, mas não substitui a explicação.",
+      "contra": "Para muitos cientistas, prever com precisão já é resolver o problema."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
+  },
+  {
+    "id": "pritchard-risco",
+    "titulo": "What is a non-foolish risk?",
+    "autor": "Duncan Pritchard",
+    "fonte": "Aeon",
+    "data": "2026-12-24",
+    "idioma": "inglês",
+    "campo": "Investimentos e Dinheiro",
+    "minutos": 13,
+    "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+    "intro": [
+      [
+        {
+          "t": "Um filósofo argumenta que probabilidade não basta para medir risco: conta "
+        },
+        {
+          "t": "quão facilmente o mal poderia acontecer",
+          "m": "criterio"
+        },
+        {
+          "t": ". Daí defende que "
+        },
+        {
+          "t": "as grandes escolhas da vida são arriscadas e podem valer a pena quando feitas com cuidado",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "O texto trata de decisões de vida, não de investimentos, e apresenta ideias de um livro do próprio autor",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Preparo reduz a chance do dano, mas não torna a escolha segura",
+      "Evitar o risco também tem custo"
+    ],
+    "tese": {
+      "frase": "Arriscar com preparo é parte de uma vida que floresce.",
+      "contra": "A ideia de quão facilmente algo pode dar errado é vaga e pode ser só probabilidade e gravidade com outro nome."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "duvida": "campo por aproximação: o ensaio fala de risco em decisões de vida e não trata de investimento; o autor também divulga o próprio livro",
+    "motivo": "campo por aproximação: o ensaio fala de risco em decisões de vida e não trata de investimento; o autor também divulga o próprio livro"
   }
 ]
