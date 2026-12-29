@@ -23,7 +23,7 @@ Quem usa o app pode desligar os científicos, então todo campo precisa continua
 - Abrir a página de cada candidato e conferir ali: link abre de graça, autor, data e título. Nunca preencher de memória.
 - Publicado a partir de 01/10/2025.
 - Sem propaganda, lista de dicas ou notícia rasa.
-- Sem relato pessoal que para na percepção. Teste: dá para escrever em uma frase uma tese que alguém inteligente poderia contestar, e que o texto sustenta com argumento além da experiência de quem escreve? Se não, não entra, por melhor que seja o autor ou o tema. (Retorno de leitor sobre `wortel-comunidade`: relato interessante, visão de mundo rasa, a tese não veio.)
+- Sem relato pessoal. Se a espinha do texto é a vida de quem escreve (memória, diário, "como foi para mim"), não entra, mesmo que tenha uma tese e cite pensadores. Experiência própria só como exemplo dentro de um argumento. (Retorno de leitor sobre `wortel-comunidade` e `oldfield-comunidade`: rasos e pessoais, relato e não artigo.)
 - Preferir a página do artigo ao PDF (o tradutor do app só funciona em página). PDF só se não houver página aberta, com `"pdf": true`.
 - NUNCA coach brasileiro focado em vender produto ou curso.
 - Não repetir link ou id que já está em `content/candidatos.json`.
