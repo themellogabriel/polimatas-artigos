@@ -339,7 +339,7 @@
     "tipo": "cientifico"
   },
   {
-    "id": "oldfield-comunidade",
+    "id": "oldfield-comunidade", "duvida": "Relato pessoal: retirado do app a pedido do leitor em 29/12/2026. Não republicar.",
     "titulo": "Living in community is where self-illusions go to die",
     "autor": "Elizabeth Oldfield",
     "fonte": "Aeon",
@@ -1627,7 +1627,7 @@
   }
  },
  {
-  "id": "wortel-comunidade",
+  "id": "wortel-comunidade", "duvida": "Relato pessoal: retirado do app a pedido do leitor em 29/12/2026. Não republicar.",
   "titulo": "Community for the Asocial",
   "autor": "Daniel Wortel-London",
   "fonte": "Plough",

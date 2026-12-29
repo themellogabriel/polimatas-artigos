@@ -96,6 +96,67 @@
     "motivo": "nota 10"
   },
   {
+    "id": "oldfield-comunidade",
+    "duvida": "Relato pessoal: retirado do app a pedido do leitor em 29/12/2026. Não republicar.",
+    "titulo": "Living in community is where self-illusions go to die",
+    "autor": "Elizabeth Oldfield",
+    "fonte": "Aeon",
+    "data": "2026-10-22",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "minutos": 21,
+    "url": "https://aeon.co/essays/living-in-community-is-where-self-illusions-go-to-die",
+    "intro": [
+      [
+        {
+          "t": "Oldfield conta por que foi morar com pessoas de fora da família e defende que "
+        },
+        {
+          "t": "ser visto de perto desfaz as ilusões que temos sobre nós mesmos",
+          "m": "tese"
+        },
+        {
+          "t": ". Ela admite que "
+        },
+        {
+          "t": "é difícil e, mal feito, machuca",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ],
+      [
+        {
+          "t": "Ela vive numa comunidade cristã intencional em Londres, então fala de dentro."
+        }
+      ]
+    ],
+    "pontos": [
+      "A busca por privacidade e autonomia nos afasta",
+      "Conflito e reparo ensinam quem somos",
+      "Comunidade dura quando tem um propósito além dela"
+    ],
+    "tese": {
+      "frase": "A gente se conhece melhor dividindo a vida do que se aperfeiçoando sozinho.",
+      "contra": "Isso pede pessoas com os mesmos valores; para muita gente não dá pra repetir."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "Relato pessoal: retirado do app a pedido do leitor em 29/12/2026. Não republicar."
+  },
+  {
     "id": "bariach-sem-mente",
     "titulo": "Why AI Doesn’t Need A ‘Mind’ To Matter",
     "autor": "Ben Bariach",
@@ -434,6 +495,62 @@
       "gratis": true
     },
     "motivo": "nota 10"
+  },
+  {
+    "id": "wortel-comunidade",
+    "duvida": "Relato pessoal: retirado do app a pedido do leitor em 29/12/2026. Não republicar.",
+    "titulo": "Community for the Asocial",
+    "autor": "Daniel Wortel-London",
+    "fonte": "Plough",
+    "data": "2026-11-21",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "minutos": 18,
+    "url": "https://www.plough.com/articles/community-for-the-asocial",
+    "intro": [
+      [
+        {
+          "t": "Historiador ligado ao Hannah Arendt Center, Wortel-London conta sua busca por pertencimento em movimentos políticos e na universidade. Conclui que "
+        },
+        {
+          "t": "a aceitação do grupo não cura quem não se aceita, e que só entra bem numa comunidade quem não depende da aprovação dela",
+          "m": "tese"
+        },
+        {
+          "t": ", apoiado em autores religiosos como Buber e Merton. "
+        },
+        {
+          "t": "É um relato pessoal, e uma vida só não prova que o caminho sirva para todos",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Pertencer não resolve a rejeição de si mesmo",
+      "A fonte desse amor não vem do grupo",
+      "Comunidade é algo que se constrói"
+    ],
+    "tese": {
+      "frase": "Quem não precisa da aprovação do grupo fica mais livre para construí-lo.",
+      "contra": "Muita gente só aprende a se aceitar sendo acolhida por outros."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "Relato pessoal: retirado do app a pedido do leitor em 29/12/2026. Não republicar."
   },
   {
     "id": "weatherby-trapaceiro",
