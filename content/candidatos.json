@@ -2120,5 +2120,112 @@
    "gratis": true
   },
   "duvida": "campo por aproximação: o ensaio fala de risco em decisões de vida e não trata de investimento; o autor também divulga o próprio livro"
+ },
+ {
+  "id": "david-babel",
+  "titulo": "Unbounded Capacity: Magnifica Humanitas, Babel, and What AI Disrupts",
+  "autor": "Joseph E. David",
+  "fonte": "Talk About: Law and Religion (ICLRS)",
+  "data": "2026-12-21",
+  "idioma": "inglês",
+  "campo": "IA e Princípios Bíblicos",
+  "minutos": 8,
+  "url": "https://talkabout.iclrs.org/2026/12/21/unbounded-capacity-magnifica-humanitas-babel-and-what-ai-disrupts/",
+  "intro": [
+   [
+    {
+     "t": "Um professor de Direito relê Babel a partir da encíclica Magnifica Humanitas. Para ele, "
+    },
+    {
+     "t": "o problema de uma capacidade nova não está só na intenção de quem constrói, mas no que ela desfaz entre as pessoas",
+     "m": "tese"
+    },
+    {
+     "t": ". "
+    },
+    {
+     "t": "É um texto curto e preliminar, com poucos exemplos, e a leitura de Gênesis que adota é disputada",
+     "m": "ressalva"
+    },
+    {
+     "t": "."
+    }
+   ]
+  ],
+  "pontos": [
+   "Babel pode ser lida como história de ruptura de laços, não só de soberba",
+   "A pergunta é o que a IA faz com a forma de nos relacionarmos",
+   "Cabe ao direito e às instituições criar limites"
+  ],
+  "tese": {
+   "frase": "Julgue uma tecnologia pelo que ela faz com os vínculos, não só pela intenção de quem a cria.",
+   "contra": "Toda técnica nova mexe com os vínculos; sem critério para separar mudança de dano, a régua vale pouco."
+  },
+  "notas": {
+   "tese": 2,
+   "autor": 2,
+   "durabilidade": 1,
+   "conversa": 2,
+   "pratica": 0
+  },
+  "conferido": {
+   "link": true,
+   "autor": true,
+   "data": true,
+   "gratis": true
+  }
+ },
+ {
+  "id": "akilan-pertencer",
+  "titulo": "Permission to belong",
+  "autor": "Ambihai Akilan",
+  "fonte": "Aeon",
+  "data": "2026-12-07",
+  "idioma": "inglês",
+  "campo": "Comunidade",
+  "minutos": 22,
+  "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+  "intro": [
+   [
+    {
+     "t": "Uma pesquisadora de migração usa a condição dos refugiados para argumentar que "
+    },
+    {
+     "t": "pertencer não pode depender só da permissão de um Estado",
+     "m": "tese"
+    },
+    {
+     "t": ". "
+    },
+    {
+     "t": "O texto parte da história da família da autora, deixa em aberto quem deveria decidir e teve apoio da Open Society Foundations",
+     "m": "ressalva"
+    },
+    {
+     "t": "."
+    }
+   ]
+  ],
+  "pontos": [
+   "Estados oferecem e negam refúgio, e também produzem deslocamento",
+   "Pertencimento pode vir de relações e obrigações com a terra e com os outros"
+  ],
+  "tese": {
+   "frase": "Pertencer é também uma relação com deveres, não apenas um documento.",
+   "contra": "Sem instituição que decida e garanta direitos, pertencer por relações não protege ninguém na fronteira."
+  },
+  "notas": {
+   "tese": 2,
+   "autor": 1,
+   "durabilidade": 2,
+   "conversa": 2,
+   "pratica": 0
+  },
+  "conferido": {
+   "link": true,
+   "autor": true,
+   "data": true,
+   "gratis": true
+  }
  }
 ]

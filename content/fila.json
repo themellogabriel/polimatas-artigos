@@ -780,5 +780,59 @@
     },
     "duvida": "campo por aproximação: o ensaio fala de risco em decisões de vida e não trata de investimento; o autor também divulga o próprio livro",
     "motivo": "campo por aproximação: o ensaio fala de risco em decisões de vida e não trata de investimento; o autor também divulga o próprio livro"
+  },
+  {
+    "id": "akilan-pertencer",
+    "titulo": "Permission to belong",
+    "autor": "Ambihai Akilan",
+    "fonte": "Aeon",
+    "data": "2026-12-07",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "minutos": 22,
+    "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+    "intro": [
+      [
+        {
+          "t": "Uma pesquisadora de migração usa a condição dos refugiados para argumentar que "
+        },
+        {
+          "t": "pertencer não pode depender só da permissão de um Estado",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "O texto parte da história da família da autora, deixa em aberto quem deveria decidir e teve apoio da Open Society Foundations",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Estados oferecem e negam refúgio, e também produzem deslocamento",
+      "Pertencimento pode vir de relações e obrigações com a terra e com os outros"
+    ],
+    "tese": {
+      "frase": "Pertencer é também uma relação com deveres, não apenas um documento.",
+      "contra": "Sem instituição que decida e garanta direitos, pertencer por relações não protege ninguém na fronteira."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "motivo": "nota 10"
   }
 ]

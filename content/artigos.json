@@ -1,5 +1,59 @@
 [
   {
+    "id": "david-babel",
+    "titulo": "Unbounded Capacity: Magnifica Humanitas, Babel, and What AI Disrupts",
+    "autor": "Joseph E. David",
+    "fonte": "Talk About: Law and Religion (ICLRS)",
+    "data": "2026-12-21",
+    "idioma": "inglês",
+    "campo": "IA e Princípios Bíblicos",
+    "minutos": 8,
+    "url": "https://talkabout.iclrs.org/2026/12/21/unbounded-capacity-magnifica-humanitas-babel-and-what-ai-disrupts/",
+    "intro": [
+      [
+        {
+          "t": "Um professor de Direito relê Babel a partir da encíclica Magnifica Humanitas. Para ele, "
+        },
+        {
+          "t": "o problema de uma capacidade nova não está só na intenção de quem constrói, mas no que ela desfaz entre as pessoas",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "É um texto curto e preliminar, com poucos exemplos, e a leitura de Gênesis que adota é disputada",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Babel pode ser lida como história de ruptura de laços, não só de soberba",
+      "A pergunta é o que a IA faz com a forma de nos relacionarmos",
+      "Cabe ao direito e às instituições criar limites"
+    ],
+    "tese": {
+      "frase": "Julgue uma tecnologia pelo que ela faz com os vínculos, não só pela intenção de quem a cria.",
+      "contra": "Toda técnica nova mexe com os vínculos; sem critério para separar mudança de dano, a régua vale pouco."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
     "id": "frazier-voz-publica",
     "titulo": "How to Give the Public a Say in AI Company Governance",
     "autor": "Kevin Frazier",
