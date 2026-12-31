@@ -2227,5 +2227,66 @@
    "data": true,
    "gratis": true
   }
- }
+ },
+  {
+    "id": "pasieka-direita",
+    "titulo": "Dreams of the far Right",
+    "autor": "Agnieszka Pasieka",
+    "fonte": "Aeon",
+    "data": "2026-01-22",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "minutos": 24,
+    "url": "https://aeon.co/essays/the-yearnings-that-take-young-europeans-into-the-far-right",
+    "intro": [
+      [
+        {
+          "t": "Uma antropóloga que acompanha militantes jovens na Itália, na Polônia e na Hungria desde 2015 defende que "
+        },
+        {
+          "t": "o que mais os atrai é a vontade de pertencer e de acreditar em algo, mais do que a revolta",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "A leitura vem de poucos movimentos e de relatos dos próprios membros e ex-membros, sem comparação com quem não entrou",
+          "m": "ressalva"
+        },
+        {
+          "t": ". Vale perguntar "
+        },
+        {
+          "t": "quem uma comunidade precisa deixar de fora para existir",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Os grupos oferecem uma comunidade fechada ligada a uma causa maior, apresentada como resposta ao individualismo",
+      "A mesma necessidade poderia levar um jovem a uma igreja, a uma ocupação ou a um grupo estudantil",
+      "Comunidade soa sempre bem, mas também se constrói por exclusão"
+    ],
+    "tese": {
+      "frase": "O desejo de comunidade é legítimo, e por isso mesmo pode levar alguém a um grupo que vive de excluir.",
+      "contra": "Dar o peso ao desejo de pertencer pode apagar que as pessoas escolhem as ideias do grupo e respondem por elas."
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  }
 ]
