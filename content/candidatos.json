@@ -2288,5 +2288,66 @@
       "data": true,
       "gratis": true
     }
-  }
+  },
+{
+ "id": "beckert-asia",
+ "titulo": "The whole of capitalism",
+ "autor": "Sven Beckert",
+ "fonte": "Aeon",
+ "data": "2026-12-08",
+ "idioma": "inglês",
+ "campo": "Investimentos e Dinheiro",
+ "minutos": 31,
+ "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+ "intro": [
+  [
+   {
+    "t": "Sven Beckert, historiador de Harvard, defende que "
+   },
+   {
+    "t": "o capitalismo não nasceu pronto na Europa com a Revolução Industrial: sua lógica foi construída ao longo de séculos por comerciantes de vários continentes, muitos deles na Ásia",
+    "m": "tese"
+   },
+   {
+    "t": ". "
+   },
+   {
+    "t": "O argumento depende de uma definição ampla de capitalismo, que inclui o capital mercantil, e quem o liga ao trabalho assalariado e à indústria pode discordar",
+    "m": "ressalva"
+   },
+   {
+    "t": ". Vale perguntar "
+   },
+   {
+    "t": "o que muda no jeito de ler o presente quando a história do dinheiro deixa de ter um único centro",
+    "m": "criterio"
+   },
+   {
+    "t": "."
+   }
+  ]
+ ],
+ "pontos": [
+  "Muito antes das fábricas, redes de comerciantes asiáticos já usavam instrumentos de crédito e de transferência de dinheiro",
+  "O domínio colonial separou o capital local do poder político e travou o desenvolvimento de boa parte da Ásia",
+  "Visto nesse prazo longo, o peso atual da economia asiática é menos surpreendente"
+ ],
+ "tese": {
+  "frase": "Só uma história do capitalismo que inclua a Ásia explica de onde veio a economia atual e para onde ela está indo.",
+  "contra": "Comércio e crédito antigos não são o mesmo que uma sociedade organizada em torno do capital, e alargar o conceito pode esconder o que mudou na indústria europeia."
+ },
+ "notas": {
+  "tese": 2,
+  "autor": 2,
+  "durabilidade": 2,
+  "conversa": 2,
+  "pratica": 0
+ },
+ "conferido": {
+  "link": true,
+  "autor": true,
+  "data": true,
+  "gratis": true
+ }
+}
 ]
