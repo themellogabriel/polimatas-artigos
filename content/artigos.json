@@ -294,6 +294,62 @@
     }
   },
   {
+    "id": "nebenzahl-guerra",
+    "titulo": "“Taking a Breath”: Online Communities During War",
+    "autor": "Naama Nebenzahl-Elitzur e Drorit Levy",
+    "fonte": "Journal of Community Psychology",
+    "data": "2026-11-26",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 0,
+    "minutos": 25,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812616",
+    "intro": [
+      [
+        {
+          "t": "As autoras entrevistaram 15 mulheres israelenses cujos companheiros foram convocados para a guerra. "
+        },
+        {
+          "t": "Pertencer nasceu de fronteira, ritual e função",
+          "m": "tese"
+        },
+        {
+          "t": ": triagem de quem entra, piadas toda noite, alguém que administra. "
+        },
+        {
+          "t": "São 15 pessoas, e a autora principal participava dos grupos",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Filtrar quem entra deu sensação de segurança",
+      "Ter um papel no grupo aprofundou o pertencimento",
+      "O custo aparece: excesso de mensagens e gente que domina"
+    ],
+    "tese": {
+      "frase": "A gente se sente parte quando o grupo tem borda, repetição e um lugar pra cada um agir.",
+      "contra": "A mesma borda que protege quem está dentro deixa quem de fora?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "tipo": "cientifico"
+  },
+  {
     "id": "wooldridge-lembra",
     "titulo": "At least it remembers",
     "autor": "Tom Wooldridge",
@@ -393,6 +449,227 @@
       "durabilidade": 2,
       "conversa": 2,
       "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "zhou-apache",
+    "titulo": "Sustaining Open Source as a Digital Commons",
+    "autor": "Lin Zhou, Charles Schweik e equipe",
+    "fonte": "International Journal of the Commons",
+    "data": "2026-11-18",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 3,
+    "minutos": 35,
+    "url": "https://thecommonsjournal.org/articles/10.5334/ijc.1727",
+    "intro": [
+      [
+        {
+          "t": "A revisão reúne cinco estudos sobre projetos de software da fundação Apache. "
+        },
+        {
+          "t": "Os que vingaram tinham atividade constante desde cedo",
+          "m": "tese"
+        },
+        {
+          "t": "; nos que pararam, cada pessoa carregava mais trabalho e chegava menos gente nova. "
+        },
+        {
+          "t": "É associação, não causa, num ambiente só",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Ter mentor acompanhou os projetos que seguiram",
+      "Conversa sobre governança e trabalho andaram soltos no primeiro ano",
+      "Sobreviver aqui significa ser promovido dentro da fundação"
+    ],
+    "tese": {
+      "frase": "Comunidade se sustenta quando o peso é dividido e entra gente nova pra dividir.",
+      "contra": "O projeto deu certo porque dividiu o trabalho, ou atraiu gente porque já estava dando certo?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 1,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "tipo": "cientifico"
+  },
+  {
+    "id": "curtin-festa",
+    "titulo": "Prosociality declines after a collective ritual",
+    "autor": "Cameron Curtin, Joseph Henrich e equipe",
+    "fonte": "Manuscrito de Harvard (aceito para Religion, Brain & Behavior)",
+    "data": "2026-11-01",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 1,
+    "minutos": 30,
+    "url": "https://henrich.fas.harvard.edu/sites/g/files/omnuum5811/files/2026-11/Curtin%20etal_Prosociality%20declines%20after%20a%20collective%20ritual.pdf",
+    "intro": [
+      [
+        {
+          "t": "Numa aldeia zapoteca, os autores mediram a generosidade antes e depois de cinco dias de festa do padroeiro. "
+        },
+        {
+          "t": "Depois da festa, as pessoas ajudaram menos",
+          "m": "tese"
+        },
+        {
+          "t": ", e a união declarada não mudou. "
+        },
+        {
+          "t": "A amostra é bem pequena e o efeito pode estar exagerado",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "A festa em si exigiu muito trabalho e doação",
+      "Caiu a disposição de ajudar quem não pode retribuir",
+      "Os autores falam em possível cansaço de cooperar"
+    ],
+    "tese": {
+      "frase": "Um ritual que cobra demais pode gastar a generosidade que deveria alimentar.",
+      "contra": "Cinco dias depois de uma festa é cedo pra dizer que o grupo ficou pior?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "pew-comunidade",
+    "titulo": "Online Community and Connection in America",
+    "autor": "Colleen McClain e equipe",
+    "fonte": "Pew Research Center",
+    "data": "2026-10-14",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 0,
+    "minutos": 20,
+    "url": "https://www.pewresearch.org/internet/2026/10/14/online-community-and-connection-in-america/",
+    "intro": [
+      [
+        {
+          "t": "Pesquisa com adultos dos Estados Unidos sobre o que as pessoas tiram de comunidades online. "
+        },
+        {
+          "t": "Estar dentro não é o mesmo que estar perto",
+          "m": "tese"
+        },
+        {
+          "t": ": quase metade dos membros não se sente muito próxima dos outros. "
+        },
+        {
+          "t": "É um retrato de um país só",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "A maioria vai por informação, diversão ou conselho",
+      "Pouco mais da metade diz se sentir aceita",
+      "Cerca de um quarto considera a comunidade muito valiosa"
+    ],
+    "tese": {
+      "frase": "Uma comunidade pode ser útil sem fazer a pessoa se sentir próxima de alguém.",
+      "contra": "Se ela entrega o que a pessoa foi buscar, falta de proximidade é mesmo um problema?"
+    },
+    "notas": {
+      "tese": 1,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "pew-saida",
+    "titulo": "About a Third of Americans Have Left an Online Community",
+    "autor": "Colleen McClain e equipe",
+    "fonte": "Pew Research Center",
+    "data": "2026-10-14",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 2,
+    "minutos": 8,
+    "url": "https://www.pewresearch.org/internet/2026/10/14/about-a-third-of-americans-have-left-an-online-community/",
+    "intro": [
+      [
+        {
+          "t": "Por que alguém sai? "
+        },
+        {
+          "t": "Perder o interesse é de longe o motivo mais citado",
+          "m": "tese"
+        },
+        {
+          "t": ", à frente de briga demais, assédio e política em excesso. "
+        },
+        {
+          "t": "São respostas de lembrança, só nos Estados Unidos",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Cerca de um terço dos adultos já saiu de alguma",
+      "Mais da metade de quem saiu cita discussões demais",
+      "Jovens saem mais, muitas vezes porque a vida mudou"
+    ],
+    "tese": {
+      "frase": "O maior risco de uma comunidade é ficar sem sentido, antes de ficar brigada.",
+      "contra": "Perder o interesse pode ser o nome educado de uma briga que a pessoa não quis contar?"
+    },
+    "notas": {
+      "tese": 1,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
     },
     "conferido": {
       "link": true,
@@ -510,6 +787,68 @@
     }
   },
   {
+    "id": "fang-motivacao",
+    "titulo": "Effects of generative artificial intelligence on students’ learning motivation: evidence from a meta-analysis",
+    "autor": "Longyue Fang, Zhenzhi Li, Bin Xiong e Zhuotao Lu",
+    "fonte": "Frontiers in Psychology",
+    "data": "2026-09-24",
+    "idioma": "inglês",
+    "campo": "Psicologia e IA",
+    "minutos": 30,
+    "tipo": "cientifico",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1832451/full",
+    "intro": [
+      [
+        {
+          "t": "Os autores juntaram 42 experimentos, com 6.059 estudantes, sobre IA generativa e motivação pra aprender. "
+        },
+        {
+          "t": "Em média a motivação subiu, mas o tanto muda muito conforme quem aprende, o quê e onde",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "Os estudos divergem bastante entre si e cobrem só cerca de três anos, então a média não vale pra todo caso",
+          "m": "ressalva"
+        },
+        {
+          "t": ". Vale perguntar "
+        },
+        {
+          "t": "se a vontade continua quando a novidade ou a ferramenta vai embora",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "A motivação que vem de dentro e a que vem de fora subiram, sem diferença clara entre as duas",
+      "Na universidade o efeito foi maior que na escola",
+      "Em idiomas o efeito foi grande; em ciências, quase nenhum"
+    ],
+    "tese": {
+      "frase": "Uma ferramenta pode dar vontade de começar; manter essa vontade é outra pergunta.",
+      "contra": "Se a motivação sobe, importa de onde ela vem?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
     "id": "landemore-assembleia",
     "titulo": "Let The People Set The Pace Of Frontier AI",
     "autor": "Hélène Landemore e Audrey Tang",
@@ -562,6 +901,62 @@
       "data": true,
       "gratis": true
     }
+  },
+  {
+    "id": "kiene-regras",
+    "titulo": "The Relational Origins of Rules in Online Communities",
+    "autor": "Charles Kiene, Benjamin Mako Hill e equipe",
+    "fonte": "CSCW 2026 (ACM)",
+    "data": "2026-09-23",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 3,
+    "minutos": 35,
+    "url": "https://mako.cc/academic/kiene_etal-relational_origins_of_rules-CSCW2026-PREPRINT.pdf",
+    "intro": [
+      [
+        {
+          "t": "Entrevistas com 40 líderes de comunidades sobre de onde vêm as regras. "
+        },
+        {
+          "t": "Muita regra existe por causa das relações, não só de problemas",
+          "m": "tese"
+        },
+        {
+          "t": ": copiar de outro grupo pra parecer sério, ou pra se diferenciar. "
+        },
+        {
+          "t": "Só os líderes foram ouvidos",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Crescer ou encolher dispara mudança de regra",
+      "A mudança depende do fôlego de voluntários",
+      "Alguns líderes consultam os membros, outros decidem sozinhos"
+    ],
+    "tese": {
+      "frase": "A regra diz quem o grupo quer ser, e não só o que ele proíbe.",
+      "contra": "Copiar regra pronta ajuda a começar ou impede o grupo de ter cara própria?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "tipo": "cientifico"
   },
   {
     "id": "milanovic-mobilidade",
@@ -663,6 +1058,69 @@
       "durabilidade": 1,
       "conversa": 2,
       "pratica": 0
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    }
+  },
+  {
+    "id": "maletta-voluntarios",
+    "titulo": "Volunteer Engagement and Retention among New and Past UK Mental Health Charity Helpline Volunteers",
+    "autor": "Rosanna May Maletta, Victoria Vass e Eric Robinson",
+    "fonte": "Voluntas (Cambridge)",
+    "data": "2026-09-01",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 2,
+    "minutos": 25,
+    "tipo": "cientifico",
+    "url": "https://www.cambridge.org/core/journals/voluntas/article/volunteer-engagement-and-retention-among-new-and-past-uk-mental-health-charity-helpline-volunteers-a-longitudinal-qualitative-study/C99D672D5FB5FB168154DE0B8F305AD7",
+    "intro": [
+      [
+        {
+          "t": "Os autores acompanharam voluntários novos e antigos de uma linha de apoio no Reino Unido por entrevistas. "
+        },
+        {
+          "t": "Vontade de ajudar não segura ninguém sozinha: o vínculo enfraquece quando faltam convívio, clareza do que se espera e confiança pra fazer a tarefa",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "São 22 pessoas de um único centro, sem ouvir voluntários antigos que continuam ativos",
+          "m": "ressalva"
+        },
+        {
+          "t": ". Vale perguntar "
+        },
+        {
+          "t": "o que um grupo seu pede das pessoas sem nunca ter dito com clareza",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Pouco contato com outros voluntários e pressão por mais responsabilidade afastam",
+      "Pedidos frequentes pra cobrir turnos vagos fizeram parte das pessoas se sentir culpada",
+      "Onde o treino era mais fraco, apareceu insegurança"
+    ],
+    "tese": {
+      "frase": "Quem entra por uma causa fica pelas condições: gente por perto, combinado claro e preparo.",
+      "contra": "Quem tem convicção forte não ficaria mesmo com um grupo mal organizado?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 2
     },
     "conferido": {
       "link": true,
@@ -840,6 +1298,118 @@
     }
   },
   {
+    "id": "charles-rituais",
+    "titulo": "Religious rituals in the United Kingdom and Brazil are associated with increased social bonding and pain threshold",
+    "autor": "Sarah J. Charles e equipe",
+    "fonte": "Proceedings of the Royal Society B",
+    "data": "2026-06-24",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 1,
+    "minutos": 30,
+    "url": "https://ora.ox.ac.uk/objects/uuid:be841196-bcad-47e7-9660-815ed1451f40/files/rqz20sw307",
+    "intro": [
+      [
+        {
+          "t": "A equipe mediu 265 pessoas antes e depois de rituais religiosos no Brasil e no Reino Unido. "
+        },
+        {
+          "t": "O vínculo entre os presentes aumentou",
+          "m": "tese"
+        },
+        {
+          "t": ", junto com a tolerância à dor, usada como sinal indireto do sistema de opioides do cérebro. "
+        },
+        {
+          "t": "Não houve grupo de controle",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Foram 24 locais de ritual nos dois países",
+      "O humor também pesou na mudança do vínculo",
+      "A tolerância à dor é só um substituto, não mede opioide"
+    ],
+    "tese": {
+      "frase": "Fazer algo junto, com o corpo e a emoção, une um grupo de um jeito que conversar sozinho não une.",
+      "contra": "Sem comparar com outro encontro qualquer, dá pra saber se foi o ritual?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "tipo": "cientifico"
+  },
+  {
+    "id": "fang-normas",
+    "titulo": "Understanding Discussions Around Norms in Heavily Moderated Knowledge-Based Online Communities",
+    "autor": "Jingchao Fang, Jia-Wei Liang e Hao-Chuan Wang",
+    "fonte": "Computer Supported Cooperative Work",
+    "data": "2026-06-22",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 1,
+    "minutos": 35,
+    "url": "https://link.springer.com/article/10.1007/s10606-026-09547-3",
+    "intro": [
+      [
+        {
+          "t": "O estudo lê discussões sobre regras num fórum muito moderado de programadores. "
+        },
+        {
+          "t": "Regra escrita continua ambígua na prática",
+          "m": "tese"
+        },
+        {
+          "t": ", e conversar sobre ela ajuda a aprender e a mudar. "
+        },
+        {
+          "t": "Os dados são de 2021 e quase não há novatos",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Quem mais sofre com a ambiguidade é o novato",
+      "A dúvida comum é qual é o jeito recomendado",
+      "Outra é por que alguém foi punido"
+    ],
+    "tese": {
+      "frase": "Regra que o grupo não pode discutir não é entendida, só obedecida ou quebrada.",
+      "contra": "Discutir toda regra não cansa quem cuida do lugar?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 1,
+      "conversa": 2,
+      "pratica": 2
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "tipo": "cientifico"
+  },
+  {
     "id": "berges-casa",
     "titulo": "A philosophy of home",
     "autor": "Sandrine Bergès",
@@ -885,6 +1455,62 @@
       "durabilidade": 2,
       "conversa": 1,
       "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "etapa": 0
+  },
+  {
+    "id": "wilson-egoismo",
+    "titulo": "Not So Selfish After All",
+    "autor": "Greg Wilson",
+    "fonte": "The Third Bit",
+    "data": "2026-05-17",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 3,
+    "minutos": 10,
+    "url": "https://third-bit.com/2026/05/17/not-so-selfish-after-all/",
+    "intro": [
+      [
+        {
+          "t": "Um ensaio contra a ideia de que todo mundo só pensa em si. "
+        },
+        {
+          "t": "Instituições que confiam tendem a receber cooperação",
+          "m": "tese"
+        },
+        {
+          "t": ", e as montadas na desconfiança produzem o egoísmo que esperam. "
+        },
+        {
+          "t": "É um ensaio em site pessoal, que você deve conferir nas referências",
+          "m": "ressalva"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Justiça e cooperação também são da natureza humana",
+      "Dar voz nas regras muda como as pessoas agem",
+      "Apoia-se em Ostrom, Bowles e Gintis"
+    ],
+    "tese": {
+      "frase": "Quem cuida de uma comunidade escolhe o comportamento que vai colher pelo jeito que desenha a confiança.",
+      "contra": "Confiar primeiro não convida quem só quer se aproveitar?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 1,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 2
     },
     "conferido": {
       "link": true,
@@ -1343,7 +1969,8 @@
       "autor": true,
       "data": true,
       "gratis": true
-    }
+    },
+    "etapa": 2
   },
   {
     "id": "seth-mitologia",
