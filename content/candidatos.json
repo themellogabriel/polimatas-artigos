@@ -2978,5 +2978,78 @@
       "data": true,
       "gratis": true
     }
+  },
+  {
+    "id": "goodman-cooperacao",
+    "titulo": "We cooperate to survive. But, if no one's looking, we compete",
+    "autor": "Jonathan R. Goodman",
+    "fonte": "Aeon",
+    "data": "2026-02-06",
+    "idioma": "inglês",
+    "campo": "Comunidade",
+    "etapa": 1,
+    "minutos": 18,
+    "url": "https://aeon.co/essays/we-cooperate-to-survive-but-if-no-ones-looking-we-compete",
+    "intro": [
+      [
+        {
+          "t": "Um cientista social de Cambridge e do Instituto Wellcome Sanger discute se somos cooperativos ou egoístas por natureza. A resposta dele: "
+        },
+        {
+          "t": "temos as duas capacidades, e o que a gente faz depende muito de a trapaça poder ser notada",
+          "m": "tese"
+        },
+        {
+          "t": ". "
+        },
+        {
+          "t": "O texto também apresenta ideias do livro do autor, e a parte em que ele trata o igualitarismo dos pequenos grupos como mito é disputada",
+          "m": "ressalva"
+        },
+        {
+          "t": ". Vale perguntar "
+        },
+        {
+          "t": "se uma regra do seu grupo torna o abuso visível ou só pede boa vontade",
+          "m": "criterio"
+        },
+        {
+          "t": "."
+        }
+      ]
+    ],
+    "pontos": [
+      "Separar as pessoas em cooperadoras e egoístas fixas esconde que a mesma pessoa muda conforme a situação",
+      "Normas e instituições locais podem dificultar a trapaça e premiar quem coopera",
+      "A saída proposta vem mais de perto do grupo e da educação do que de imposição de cima"
+    ],
+    "tese": {
+      "frase": "Confiar num grupo é também cuidar para que passar a perna nele não saia de graça.",
+      "contra": "Se tudo depende de ser visto, a vigilância não acaba tomando o lugar da confiança?"
+    },
+    "notas": {
+      "tese": 2,
+      "autor": 2,
+      "durabilidade": 2,
+      "conversa": 2,
+      "pratica": 1
+    },
+    "conferido": {
+      "link": true,
+      "autor": true,
+      "data": true,
+      "gratis": true
+    },
+    "pergunta": "Pense numa vez em que você fez a sua parte num grupo sem ninguém estar olhando, ou deixou de fazer. O que pesou na sua escolha?",
+    "areas": [
+      {
+        "area": "Ecologia",
+        "porque": "Na simbiose entre espécies, a parceria se mantém melhor quando quem só tira proveito pode ser cortado."
+      },
+      {
+        "area": "Contabilidade",
+        "porque": "Auditoria e dupla conferência existem para que o desvio apareça, mesmo entre pessoas de confiança."
+      }
+    ]
   }
 ]
